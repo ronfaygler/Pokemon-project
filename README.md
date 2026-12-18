@@ -1,3 +1,30 @@
-# Pokemon-project
-In C language.
-The project subject is Pokemon fights. In the project, the input is a file with Pokemon details. The Pokemons get created and inserted into a max heap by their strength value. The nodes of the heap are linked lists. Every linked list includes Pokemons of the same type. The user can choose some actions: create or delete a Pokemon, and the main action - Pokemon battles. The battle is between a new pokemon that the user defines, and the best Pokemon that the code chooses from the heap, for the specific battle. The user recieves the results of the fight. 
+# Pokémon Battle System
+
+A Pokémon battle simulation system developed in C, featuring custom data structures and manual memory management.
+
+## Project Overview
+
+The system reads Pokémon details from an input file, creates Pokémon objects, and organizes them by type. Each type is represented by a Max Heap that stores Pokémon according to their strength, while the heaps are managed through a Linked List.
+
+Users can create and remove Pokémon, view existing Pokémon, and initiate battles. During a battle, the system evaluates the strongest Pokémon from each category and selects the most suitable opponent for the Pokémon defined by the user. The battle results are then displayed.
+
+## Key Features
+
+- Custom implementation of Max Heap and Linked List.
+- Generic data structures using function pointers.
+- Efficient insertion, removal, and retrieval of Pokémon.
+- Opponent selection based on battle-specific strength calculations.
+- Dynamic memory allocation and manual memory management.
+- Modular design using Abstract Data Types (ADTs).
+
+## Technologies and Concepts
+
+- C
+- Data Structures and Algorithms
+- Generic Programming
+- Function Pointers
+- Memory Management
+- Abstract Data Types (ADTs)
+- Time Complexity Analysis
+
+All core data structures and battle logic were implemented from scratch.
